@@ -1,0 +1,9 @@
+project: savantenvs/compact_str
+target: text_ops
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/text_ops/testsuite
+cmds:
+  - cmd: /mayhem/fuzzers/text_ops
+    libfuzzer: true
+    timeout: 30
